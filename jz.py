@@ -47,7 +47,7 @@ for m in merkozesek:
   if m.idopont == '2004-11-21':
     print(f'\t{m.hazai_csapat} - {m.idegen_csapat} ({m.hazai_pont}:{m.idegen_pont})')
 
-stadionok:dict[str:int] = {}
+stadionok = {}
 
 for m in merkozesek:
   if m.helyszin not in stadionok.keys():
